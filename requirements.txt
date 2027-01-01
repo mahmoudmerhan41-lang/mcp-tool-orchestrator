@@ -1,0 +1,5 @@
+# Demo runs on the Python standard library only — no API key required.
+# For a production version with a real MCP client + LLM planner:
+# mcp>=1.0
+# openai>=1.0
+# langgraph>=0.2
